@@ -1,0 +1,41 @@
+### Getting started:
+
+Right. Now that you've probably picked your jaw up off the floor, let's get started:
+
+0. Grab the reference documentation - it will be invaluable for debugging the simulated STM platform:
+Datasheet - with F407 specifics:
+[dm00037051.pdf](https://github.com/vintagepc/MINI404/files/5647292/dm00037051.pdf)
+General Reference manual for the Stm32Fxxx family describing the various registers and peripherals:
+https://www.st.com/resource/en/reference_manual/dm00031020-stm32f405-415-stm32f407-417-stm32f427-437-and-stm32f429-439-advanced-arm-based-32-bit-mcus-stmicroelectronics.pdf
+
+1. Clone the repository and install whatever your system needs to build QEMU. (If you build it but do not get a graphical window, ensure your system has the required SDL2 development libraries installed, then re-run configure and rebuild)
+
+then, 
+`./configure --disable-werror --target-list=buddy-softmmu`
+`./make -j[# of threads]`
+
+Output will be found in `build/buddy-softmmu/qemu-system-buddy`
+
+Note - currently the bootloader variant crashes the system (#2), so you must run a .bin file built without the bootloader.
+Make sure you run the .bin, attempting to run the raw ELF will not work as it is too large for the simulated memory.
+
+Launch with `./qemu-system-buddy -machine prusabuddy -kernel [filename_noboot.bin]` 
+For convenience:  [mini_debug_noboot.bin.zip](https://github.com/vintagepc/MINI404/files/5669193/mini_debug_noboot.bin.zip)
+
+If using IPC mode and MK404, build the pipe-frontend branch of MK404. Launch it with the `IPCPrinter` option. 
+Then, symlink the MK404.IPC file it creates to the same directory as the QEMU binary. 
+
+Useful options: 
+`-d guest_errors` to print invalid accesses (e.g if you get "couldn't escalate to hard fault" errors)
+`-d unimp` to print "unimplemented" logging. Very spammy but might reveal why something doesn't work right if you capture it and narrow down to the part you are interested in.
+
+`-S -s` Starts the debugging listener for the guest OS and pauses execution so you can use GDB etc (`target remote :1234`) to debug the running firmware. (use `gdb [elf file]` to load the debug symbols.)
+
+Sources are in `hw/arm/prusa/` as a self contained folder for easy future migration of qemu versions. `
+
+`CTRL+ALT+G` will release the keyboard/mouse from the Qemu window.
+LMB and scroll wheel are the rotary encoder.
+
+**NOTE: ** Do not hit breakpoints in QEMU with the cursor grabbed! You will be unable to release it as keypresses are not processed - and may need to kill your windowing system to regain use of the system.
+
+Enter/keyboard up/down arrows will also move the encoder without grabbing the mouse
