@@ -25,8 +25,10 @@ Make sure you run the .bin, attempting to run the raw ELF will not work as it is
 Launch with `./qemu-system-buddy -machine prusabuddy -kernel [filename_noboot.bin]` 
 For convenience:  [mini_debug_noboot.bin.zip](https://github.com/vintagepc/MINI404/files/5669193/mini_debug_noboot.bin.zip)
 
-If using IPC mode and MK404, build the pipe-frontend branch of MK404. Launch it with the `IPCPrinter` option. 
-Then, symlink the MK404.IPC file it creates to the same directory as the QEMU binary. 
+If using IPC mode and MK404, build the [pipe-frontend](https://github.com/vintagepc/MK404/tree/pipe-frontend) branch of MK404. Launch it with the `IPCPrinter` option. (`./MK404 IPCPrinter`)
+It will create a `MK404.IPC` file in the same directory as the MK404 executable, and wait for QEMU to connect.
+Symlink this IPC file to the same directory as the QEMU binary (`qemu-system-buddy`), e.g. `ln -s /path/to/MK404.IPC /path/to/qemu/binary/dir/`
+Then launch the Qemu binary. It will detect the IPC link and use MK404 for simulation display of indicators and motor positions.
 
 Useful options: 
 `-d guest_errors` to print invalid accesses (e.g if you get "couldn't escalate to hard fault" errors)
