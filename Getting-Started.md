@@ -30,6 +30,8 @@ It will create a `MK404.IPC` file in the same directory as the MK404 executable,
 Symlink this IPC file to the same directory as the QEMU binary (`qemu-system-buddy`), e.g. `ln -s /path/to/MK404.IPC /path/to/qemu/binary/dir/`
 Then launch the Qemu binary. It will detect the IPC link and use MK404 for simulation display of indicators and motor positions.
 
+MK404 can continue running in the background across multiple quits and restarts of QEMU without issue, but if you close it or wish to stop using the IPC functionality, be sure to clean up the invalid symlink, as otherwise QEMU may hang during startup. 
+
 Useful options: 
 `-d guest_errors` to print invalid accesses (e.g if you get "couldn't escalate to hard fault" errors)
 `-d unimp` to print "unimplemented" logging. Very spammy but might reveal why something doesn't work right if you capture it and narrow down to the part you are interested in.
