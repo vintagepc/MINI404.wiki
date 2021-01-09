@@ -15,7 +15,7 @@ https://www.st.com/resource/en/reference_manual/dm00031020-stm32f405-415-stm32f4
 1. Clone the repository and install whatever your system needs to build QEMU. (If you build it but do not get a graphical window, ensure your system has the required SDL2 development libraries installed, then re-run configure and rebuild)
 
 then, 
-`./configure --disable-werror --target-list=buddy-softmmu`
+`./configure --target-list=buddy-softmmu`
 `./make -j[# of threads]`
 
 Output will be found in `build/buddy-softmmu/qemu-system-buddy`
