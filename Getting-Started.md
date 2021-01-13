@@ -20,10 +20,10 @@ then,
 
 Output will be found in `build/buddy-softmmu/qemu-system-buddy`
 
-Note - currently the bootloader variant crashes the system (#2), so you must run a .bin file built without the bootloader.
-Make sure you run the .bin, attempting to run the raw ELF will not work as it is too large for the simulated memory.
+Note - You can run a .bin file built without the bootloader (`mini_debug_noboot.bin`) or a `.bbf` file. If using the latter, then a copy of the buddy board bootloader must be placed in the same directory and named `bootloader.bin`.
+Attempting to run the raw ELF will not work as it is too large for the simulated memory. (We should fix this at some point so that debugging doesn't require you to keep track of pairs of ELF binaries and .bins)
 
-Launch with `./qemu-system-buddy -machine prusabuddy -kernel [filename_noboot.bin]` 
+Launch with `./qemu-system-buddy -machine prusabuddy -kernel [filename.[bin|bbf]]` 
 For convenience:  [mini_debug_noboot.bin.zip](https://github.com/vintagepc/MINI404/files/5669193/mini_debug_noboot.bin.zip)
 
 If using IPC mode and MK404, build the [pipe-frontend](https://github.com/vintagepc/MK404/tree/pipe-frontend) branch of MK404. Launch it with the `IPCPrinter` option. (`./MK404 IPCPrinter`)
