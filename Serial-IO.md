@@ -8,10 +8,9 @@ This will move the serial port from USB to USART1 (which is on the white header 
 From there, you can start QEMU with additional command line options as documented for `-serial`. 
 
 If you do not provide any, then by default, the serial terminal is available on VC3. To access it, press `CTRL+ALT+3` while the QEMU window has focus. 
-
 ![image](https://user-images.githubusercontent.com/53943260/105121512-4d1ed480-5aa2-11eb-8fa3-de8982a292eb.png)
 
-You can type in this window to send commands to Marlin:
+You can type in this window to send commands to Marlin: `CTRL+[PGUP|PGDN]` will let you scroll up and down in the output history.
 
 ![image](https://user-images.githubusercontent.com/53943260/105121555-61fb6800-5aa2-11eb-8769-912ff4a51d8b.png)
 
