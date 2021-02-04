@@ -1,0 +1,9 @@
+Using a USB drive with Mini404 currently requires a raw image of the drive to be taken. You can use `dd` or any other tool as you wish, or create an empty FAT32 image with MK404 and copy files to it using `mcopy`. 
+
+To attach the drive to the system, pass the following command line arguments to `qemu-system-buddy`:
+- `-drive if=none,id=usbstick,format=raw,file=[filename.img]` to tell QEMU you wish to use a file as a virtual disk
+- `-device usb-storage,drive=usbstick` to instruct it to attach the named drive (`usbstick`) as a USB Mass Storage Controller.
+
+:warning: QEMU does support passing through host USB devices, but this has NOT been tested/verfied with the Mini404 USB controller at this time - do not attempt it with a drive containing data you care about! :warning: 
+
+:x: Do not attach devices other than USB storage, including virtual hubs. The Mini firmware does not like that, and we've had to prevent QEMU automatically adding a hub as part of the mainline chainges for this project!
