@@ -7,3 +7,7 @@ To attach the drive to the system, pass the following command line arguments to 
 :warning: QEMU does support passing through host USB devices, but this has NOT been tested/verfied with the Mini404 USB controller at this time - do not attempt it with a drive containing data you care about! :warning: 
 
 :x: Do not attach devices other than USB storage, including virtual hubs. The Mini firmware does not like that, and we've had to prevent QEMU automatically adding a hub as part of the mainline chainges for this project!
+
+If you get this error:
+`qemu-system-buddy: -device usb-storage,drive=usbstick: 'usb-storage' is not a valid device model name`
+it just means you need to rerun the `configure` build tool with the `--enable-libusb` argument. 
