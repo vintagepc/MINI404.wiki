@@ -10,9 +10,7 @@ To run a script you've written, `use script=[file]` instead, for example:
 
 `./qemu-system-buddy -machine prusabuddy -kernel mini_debug_noboot.bin -append script=myscript.txt`
 
-### Current options:
-
-# Scripting options for the selected printer:
+# Current scripting options:
 ### buddy-input::
  - `Push()                        ` - `Presses the encoder`
  - `Twist(int)                    ` - `Twists the encoder up(1)/down(-1)`
