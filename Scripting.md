@@ -6,7 +6,7 @@ To view scripting options, add `-append scripthelp` to the QEMU commandline, e.g
 
 `./qemu-system-buddy -machine prusabuddy -kernel mini_debug_noboot.bin -append scripthelp`
 
-To run a script you've written, `use script=[file]` instead, for example:
+To run a script you've written, use `script=[file]` instead, for example:
 
 `./qemu-system-buddy -machine prusabuddy -kernel mini_debug_noboot.bin -append script=myscript.txt`
 
