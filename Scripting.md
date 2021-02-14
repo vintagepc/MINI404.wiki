@@ -19,5 +19,38 @@ To run a script you've written, use `script=[file]` instead, for example:
 ### buddy-input::
  - `Push()                        ` - `Presses the encoder`
  - `Twist(int)                    ` - `Twists the encoder up(1)/down(-1)`
+### heater::
+ - `Open()                        ` - `Sets heater as open-circuit`
+ - `Restore()                     ` - `Restores normal (non-open or runaway) state`
+ - `Runaway()                     ` - `Sets heater as if in thermal runaway`
+### heater1::
+ - `Open()                        ` - `Sets heater as open-circuit`
+ - `Restore()                     ` - `Restores normal (non-open or runaway) state`
+ - `Runaway()                     ` - `Sets heater as if in thermal runaway`
 ### st7789v::
  - `Screenshot(string)            ` - `Takes a screenshot to the specified file.`
+### thermistor::
+ - `Disconnect()                  ` - `Disconnects the thermistor`
+ - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
+ - `Set(float)                    ` - `Sets the temperature to a given value.`
+ - `Short()                       ` - `Shorts the thermistor`
+### thermistor1::
+ - `Disconnect()                  ` - `Disconnects the thermistor`
+ - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
+ - `Set(float)                    ` - `Sets the temperature to a given value.`
+ - `Short()                       ` - `Shorts the thermistor`
+### thermistor2::
+ - `Disconnect()                  ` - `Disconnects the thermistor`
+ - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
+ - `Set(float)                    ` - `Sets the temperature to a given value.`
+ - `Short()                       ` - `Shorts the thermistor`
+### thermistor3::
+ - `Disconnect()                  ` - `Disconnects the thermistor`
+ - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
+ - `Set(float)                    ` - `Sets the temperature to a given value.`
+ - `Short()                       ` - `Shorts the thermistor`
+### thermistor4::
+ - `Disconnect()                  ` - `Disconnects the thermistor`
+ - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
+ - `Set(float)                    ` - `Sets the temperature to a given value.`
+ - `Short()                       ` - `Shorts the thermistor`
