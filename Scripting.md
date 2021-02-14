@@ -11,6 +11,11 @@ To run a script you've written, `use script=[file]` instead, for example:
 `./qemu-system-buddy -machine prusabuddy -kernel mini_debug_noboot.bin -append script=myscript.txt`
 
 # Current scripting options:
+### ScriptHost::
+ - `Log(string)                   ` - `Print the std::string to stdout`
+ - `SetQuitOnTimeout(bool)        ` - `If 1, quits when a timeout occurs. Exit code will be non-zero.`
+ - `SetTimeoutMs(int)             ` - `Sets a timeout for actions that wait for an event`
+ - `WaitMs(int)                   ` - `Wait the specified number of milliseconds. (10 ms resolution)`
 ### buddy-input::
  - `Push()                        ` - `Presses the encoder`
  - `Twist(int)                    ` - `Twists the encoder up(1)/down(-1)`
