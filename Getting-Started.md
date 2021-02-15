@@ -35,7 +35,7 @@ Then launch the Qemu binary. It will detect the IPC link and use MK404 for simul
 
 MK404 can continue running in the background across multiple quits and restarts of QEMU without issue, but if you close it or wish to stop using the IPC functionality, be sure to clean up the invalid symlink, as otherwise QEMU may hang during startup. 
 
-Useful options: 
+## Useful options: 
 `-d guest_errors` to print invalid accesses (e.g if you get "couldn't escalate to hard fault" errors)
 `-d unimp` to print "unimplemented" logging. Very spammy but might reveal why something doesn't work right if you capture it and narrow down to the part you are interested in.
 
@@ -49,3 +49,9 @@ LMB and scroll wheel are the rotary encoder.
 **NOTE: ** Do not hit breakpoints in QEMU with the cursor grabbed! You will be unable to release it as keypresses are not processed - and may need to kill your windowing system to regain use of the system.
 
 Enter/keyboard up/down arrows will also move the encoder without grabbing the mouse
+
+## Problems?
+- If you do not see any graphical output whatsoever, make sure you have (at minimum) SDL development packages involved. This will net you a plain window as seen above. For a more advanced UI, also install GTK development packages. This will make it more convenient to manage some aspects of the virtual machine and consoles through menus and a tabbed interface. 
+- If Mini404 starts, but you only get a black window instead of the mini firmware, double check the -kernel argument. Be sure you are using either the noboot variant, or a .bbf file (with bootloader.bin in the appropriate location)
+- USB support requires libusb, make sure this is detected and enabled by the `./configure` step if you intend to use it to connect a drive image.
+- librt is also required for the shared memory queue with MK404. I believe this is a standard development package, but you will get link errors if it is missing.
