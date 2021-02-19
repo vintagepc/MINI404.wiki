@@ -18,15 +18,24 @@ To run a script you've written, use `script=[file]` instead, for example:
  - `WaitMs(int)                   ` - `Wait the specified number of milliseconds. (10 ms resolution)`
 ### buddy-input::
  - `Push()                        ` - `Presses the encoder`
+ - `Reset()                       ` - `Resets the printer`
  - `Twist(int)                    ` - `Twists the encoder up(1)/down(-1)`
+### fan::
+ - `Resume()                      ` - `Resumes a stalled fan.`
+ - `Stall()                       ` - `Stalls the fan tachometer`
+### fan1::
+ - `Resume()                      ` - `Resumes a stalled fan.`
+ - `Stall()                       ` - `Stalls the fan tachometer`
 ### heater::
  - `Open()                        ` - `Sets heater as open-circuit`
  - `Restore()                     ` - `Restores normal (non-open or runaway) state`
  - `Runaway()                     ` - `Sets heater as if in thermal runaway`
+ - `SetTemp(float)                ` - `Sets the current temperature the heater uses to update the thermistor`
 ### heater1::
  - `Open()                        ` - `Sets heater as open-circuit`
  - `Restore()                     ` - `Restores normal (non-open or runaway) state`
  - `Runaway()                     ` - `Sets heater as if in thermal runaway`
+ - `SetTemp(float)                ` - `Sets the current temperature the heater uses to update the thermistor`
 ### st7789v::
  - `Screenshot(string)            ` - `Takes a screenshot to the specified file.`
 ### thermistor::
