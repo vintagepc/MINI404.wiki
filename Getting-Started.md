@@ -29,8 +29,9 @@ Launch with `./qemu-system-buddy -machine prusabuddy -kernel [filename.[bin|bbf]
 For convenience:  [mini_debug_noboot.bin.zip](https://github.com/vintagepc/MINI404/files/5669193/mini_debug_noboot.bin.zip)
 
 If using IPC mode and MK404, build the [pipe-frontend](https://github.com/vintagepc/MK404/tree/pipe-frontend) branch of MK404. Launch it with the `IPCPrinter` option. (`./MK404 IPCPrinter`)
-It will create a `MK404.IPC` file in the same directory as the MK404 executable, and wait for QEMU to connect.
-Symlink this IPC file to the same directory as the QEMU binary (`qemu-system-buddy`), e.g. `ln -s /path/to/MK404.IPC /path/to/qemu/binary/dir/`
+~~It will create a `MK404.IPC` file in the same directory as the MK404 executable, and wait for QEMU to connect. 
+Symlink this IPC file to the same directory as the QEMU binary (`qemu-system-buddy`), e.g. `ln -s /path/to/MK404.IPC /path/to/qemu/binary/dir/`~~
+(Recent versions will use a shared memory queue instead of a named pipe, this symlink step is no longer required.)
 Then launch the Qemu binary. It will detect the IPC link and use MK404 for simulation display of indicators and motor positions.
 
 MK404 can continue running in the background across multiple quits and restarts of QEMU without issue, but if you close it or wish to stop using the IPC functionality, be sure to clean up the invalid symlink, as otherwise QEMU may hang during startup. 
