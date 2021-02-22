@@ -12,5 +12,6 @@ Currently, the only supported arguments are:
 
 - `scripthelp` - Prints script syntax options to the terminal and quits. 
 - `script=[file]` - Executes `[file]` as a script in the scripting engine. 
+- `appendix` - sets a simulated appendix as present on the simulator (Only works if using bootloader/.bbf)
 
 Unrecognized options are ignored as opposed to generating an error. 
