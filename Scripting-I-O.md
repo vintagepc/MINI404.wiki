@@ -5,6 +5,8 @@ For example, to create a virtual terminal QEMU window, append the following:
 
 In theory, any other qemu character device should work as well, for example pipes or PTYs. 
 
+**Note**: If using a PTY or pipe to interface scripting to an external program, the local echo and reprinting can make it annoying to parse responses. To disable local echo of input, use `-global p404-scriptcon.no_echo=true` as a command line argument to `qemu-system-buddy`. 
+
 For convenience: 
 ```
 Character device options:
