@@ -1,17 +1,27 @@
 # Scripting options for the selected printer:
+### E::
+ - `GetPosFloat()                 ` - `Reports current position in mm.`
 ### ScriptHost::
  - `Log(string)                   ` - `Print the std::string to stdout`
  - `SetQuitOnTimeout(bool)        ` - `If 1, quits when a timeout occurs. Exit code will be non-zero.`
  - `SetTimeoutMs(int)             ` - `Sets a timeout for actions that wait for an event`
  - `WaitMs(int)                   ` - `Wait the specified number of milliseconds. (10 ms resolution)`
+### X::
+ - `GetPosFloat()                 ` - `Reports current position in mm.`
+### Y::
+ - `GetPosFloat()                 ` - `Reports current position in mm.`
+### Z::
+ - `GetPosFloat()                 ` - `Reports current position in mm.`
 ### buddy-input::
  - `Push()                        ` - `Presses the encoder`
  - `Reset()                       ` - `Resets the printer`
  - `Twist(int)                    ` - `Twists the encoder up(1)/down(-1)`
 ### fan::
+ - `GetRPM()                      ` - `Reports the current RPM`
  - `Resume()                      ` - `Resumes a stalled fan.`
  - `Stall()                       ` - `Stalls the fan tachometer`
 ### fan1::
+ - `GetRPM()                      ` - `Reports the current RPM`
  - `Resume()                      ` - `Resumes a stalled fan.`
  - `Stall()                       ` - `Stalls the fan tachometer`
 ### heater::
@@ -31,26 +41,31 @@
  - `Screenshot(string)            ` - `Takes a screenshot to the specified file.`
 ### thermistor::
  - `Disconnect()                  ` - `Disconnects the thermistor`
+ - `GetTemp()                     ` - `Prints the current temperature`
  - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
  - `Set(float)                    ` - `Sets the temperature to a given value.`
  - `Short()                       ` - `Shorts the thermistor`
 ### thermistor1::
  - `Disconnect()                  ` - `Disconnects the thermistor`
+ - `GetTemp()                     ` - `Prints the current temperature`
  - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
  - `Set(float)                    ` - `Sets the temperature to a given value.`
  - `Short()                       ` - `Shorts the thermistor`
 ### thermistor2::
  - `Disconnect()                  ` - `Disconnects the thermistor`
+ - `GetTemp()                     ` - `Prints the current temperature`
  - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
  - `Set(float)                    ` - `Sets the temperature to a given value.`
  - `Short()                       ` - `Shorts the thermistor`
 ### thermistor3::
  - `Disconnect()                  ` - `Disconnects the thermistor`
+ - `GetTemp()                     ` - `Prints the current temperature`
  - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
  - `Set(float)                    ` - `Sets the temperature to a given value.`
  - `Short()                       ` - `Shorts the thermistor`
 ### thermistor4::
  - `Disconnect()                  ` - `Disconnects the thermistor`
+ - `GetTemp()                     ` - `Prints the current temperature`
  - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
  - `Set(float)                    ` - `Sets the temperature to a given value.`
  - `Short()                       ` - `Shorts the thermistor`
