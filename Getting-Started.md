@@ -1,12 +1,4 @@
-![image](https://user-images.githubusercontent.com/53943260/99891906-f2513400-2c3c-11eb-91ea-07c4215e6581.png)
-
-![image](https://user-images.githubusercontent.com/53943260/104327435-c58d0080-54b8-11eb-98fb-31ec1858682b.png)![image](https://user-images.githubusercontent.com/53943260/99891849-5fb09500-2c3c-11eb-833a-6b0b3b5e7545.png)![image](https://user-images.githubusercontent.com/53943260/99891866-7b1ba000-2c3c-11eb-804b-427196de95df.png)![image](https://user-images.githubusercontent.com/53943260/99891868-8242ae00-2c3c-11eb-91fd-7bab7657e3ee.png)![image](https://user-images.githubusercontent.com/53943260/101267602-70770580-3728-11eb-97f5-f6258eec8e11.png)![image](https://user-images.githubusercontent.com/53943260/101993374-12967080-3c88-11eb-915a-82a25005cbed.png)![image](https://user-images.githubusercontent.com/53943260/104094225-76975f00-525d-11eb-8bba-1d2388fc085d.png)
-
-
-
 ### Getting started:
-
-Right. Now that you've probably picked your jaw up off the floor, let's get started:
 
 0. Grab the reference documentation - it will be invaluable for debugging the simulated STM platform:
 Datasheet - with F407 specifics:
@@ -14,7 +6,7 @@ Datasheet - with F407 specifics:
 General Reference manual for the Stm32Fxxx family describing the various registers and peripherals:
 https://www.st.com/resource/en/reference_manual/dm00031020-stm32f405-415-stm32f407-417-stm32f427-437-and-stm32f429-439-advanced-arm-based-32-bit-mcus-stmicroelectronics.pdf
 
-1. Clone the repository and install whatever your system needs to build QEMU. (If you build it but do not get a graphical window, ensure your system has the required SDL2 development libraries installed, then re-run configure and rebuild)
+1. Clone the repository and install whatever your system needs to build QEMU. (If you build it but do not get a graphical window, ensure your system has the required GTK3/SDL2 development libraries installed, then re-run configure and rebuild)
 
 then, 
 `./configure --target-list=buddy-softmmu`
