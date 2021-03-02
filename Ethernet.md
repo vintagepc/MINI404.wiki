@@ -6,6 +6,8 @@ For example, to pass port 3333 on the host to port 80 on the guest, use this com
 
 `-netdev user,id=mini-eth,hostfwd=tcp::3333-:80`
 
+and then you will be able to access the Mini's web interface by browsing to http://localhost:3333 in your web browser.
+
 For more information on the available options, see the official networking documentation for QEMU:
 
 - [QEMU Networking](https://wiki.qemu.org/Documentation/Networking#User_Networking_.28SLIRP.29)
