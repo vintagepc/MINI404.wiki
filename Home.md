@@ -10,9 +10,9 @@ Note that "works" means the part is functional for the current needs of the simu
 Name|Description|Status 
 ----|-----------|------
 Bootloader/.bbf| Used to load stock images | :heavy_check_mark: Works
-CDC (USB) | Serial USB control | :heavy_multiplication_x: Not working. Use a workaround to re-route serial to UART 1 and then use the serial VC. 
+CDC (USB) | Serial USB control | :heavy_multiplication_x: :memo:  Not working/in progress (#29). Use a workaround to re-route serial to UART 1 and then use the serial VC. 
 EEPROM/flash | persistent storage|  :heavy_check_mark: Works (`-pflash`, `-mtdblock`, see [Flash Storage Persistence](/vintagepc/MINI404/wiki/Flash-Storage-Persistence))
-Ethernet | LAN connectivity | :heavy_check_mark: Appears to work, see [Ethernet](/vintagepc/MINI404/wiki/Ethernet))
+Ethernet | LAN connectivity | :heavy_check_mark: Appears to work, see [Ethernet](/vintagepc/MINI404/wiki/Ethernet)
 Fan| Simulated fan component |:heavy_check_mark: Works - with tachometer feedback
 Heater| Simulated heater cartridge | :heavy_check_mark: Works, feeds back temperature to thermistors.
 IRSensor| IR-based MKxS sensor | :heavy_check_mark: Works.
