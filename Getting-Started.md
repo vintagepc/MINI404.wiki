@@ -18,7 +18,9 @@ Note - You can run a .bin file built without the bootloader (`mini_debug_noboot.
 Attempting to run the raw ELF will not work as it is too large for the simulated memory. (We should fix this at some point so that debugging doesn't require you to keep track of pairs of ELF binaries and .bins)
 
 Launch with `./qemu-system-buddy -machine prusabuddy -kernel [filename.[bin|bbf]]` 
-For convenience:  [mini_debug_noboot.bin.zip](https://github.com/vintagepc/MINI404/files/5669193/mini_debug_noboot.bin.zip)
+
+~~For convenience:  [mini_debug_noboot.bin.zip](https://github.com/vintagepc/MINI404/files/5669193/mini_debug_noboot.bin.zip)~~
+(Don't use, it is no longer working due to recent changes)
 
 If using IPC mode and MK404, build the [pipe-frontend](https://github.com/vintagepc/MK404/tree/pipe-frontend) branch of MK404. Launch it with the `IPCPrinter` option. (`./MK404 IPCPrinter`)
 ~~It will create a `MK404.IPC` file in the same directory as the MK404 executable, and wait for QEMU to connect. 
