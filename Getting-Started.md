@@ -1,6 +1,6 @@
 ### Getting started:
 
-0. Grab the reference documentation - it will be invaluable for debugging the simulated STM platform:
+0. If you plan to develop, grab the reference documentation - it will be invaluable for debugging the simulated STM platform:
 Datasheet - with F407 specifics:
 [dm00037051.pdf](https://github.com/vintagepc/MINI404/files/5647292/dm00037051.pdf)
 General Reference manual for the Stm32Fxxx family describing the various registers and peripherals:
