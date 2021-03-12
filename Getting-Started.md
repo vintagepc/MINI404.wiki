@@ -14,7 +14,7 @@ then,
 
 `./configure --target-list=buddy-softmmu`
 
-`./make -j[# of threads]`
+`make -j[# of threads]`
 
 --> Do not run ninja directly. QEMU uses make to chain dependencies, so you will get build errors if you try.
 
