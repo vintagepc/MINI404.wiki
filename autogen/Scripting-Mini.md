@@ -12,7 +12,7 @@
  - `GetPosFloat()                 ` - `Reports current position in mm.`
 ### Z::
  - `GetPosFloat()                 ` - `Reports current position in mm.`
-### buddy-input::
+### encoder-input::
  - `Push()                        ` - `Presses the encoder`
  - `Reset()                       ` - `Resets the printer`
  - `Twist(int)                    ` - `Twists the encoder up(1)/down(-1)`
