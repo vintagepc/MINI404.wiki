@@ -25,8 +25,7 @@ Attempting to run the raw ELF will not work as it is too large for the simulated
 
 Launch with `./qemu-system-buddy -machine prusabuddy -kernel [filename.[bin|bbf]]` 
 
-~~For convenience:  [mini_debug_noboot.bin.zip](https://github.com/vintagepc/MINI404/files/5669193/mini_debug_noboot.bin.zip)~~
-(Don't use, it is no longer working due to recent changes)
+- For convenience (v4.3.1):  [mini_release_noboot.bin.zip](https://help.prusa3d.com/wp-content/uploads/2021/03/mini_release_noboot.zip)
 
 If using IPC mode and MK404, build the [pipe-frontend](https://github.com/vintagepc/MK404/tree/pipe-frontend) branch of MK404. Launch it with the `IPCPrinter` option. (`./MK404 IPCPrinter`)
 ~~It will create a `MK404.IPC` file in the same directory as the MK404 executable, and wait for QEMU to connect. 
