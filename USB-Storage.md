@@ -6,8 +6,8 @@ To attach the drive to the system, pass the following command line arguments to 
 
 :warning: QEMU does support passing through host USB devices, but this has NOT been tested/verfied with the Mini404 USB controller at this time - do not attempt it with a drive containing data you care about! :warning: 
 
-:warning: There is a known bug that the boot will hang if you have a USB drive connected at startup and are using a bootloader/.bbf combo to run the firmware. I cannot fix this without access to the bootloader source code to debug what it is trying to do. 
-- Workaround: Use a compiled mini_debug_noboot.bin instead to run without the bootloader.
+:warning: There is a known bug that QEMU will hang if you attempt to hot-plug a USB device. (#59).
+- Workaround: Do not hotplug usb drives with device_add in the QEMU console. Connect them at startup with `-device usb-storage` options.
 
 :x: Do not attach devices other than USB storage, including virtual hubs. The Mini firmware does not like that, and we've had to prevent QEMU automatically adding a hub as part of the mainline chainges for this project!
 
