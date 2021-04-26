@@ -39,17 +39,17 @@ MK404 can continue running in the background across multiple quits and restarts 
 `-d guest_errors` to print invalid accesses (e.g if you get "couldn't escalate to hard fault" errors)
 `-d unimp` to print "unimplemented" logging. Very spammy but might reveal why something doesn't work right if you capture it and narrow down to the part you are interested in.
 
-`-S -s` Starts the debugging listener for the guest OS and pauses execution so you can use GDB etc (`target remote :1234`) to debug the running firmware. (use `gdb [elf file]` to load the debug symbols.) If you have VS code with the "native debugging" extension, you can use this launch config with the Buddy firmware repository for debugging Mini firmware:
+`-S -s` Starts the debugging listener for the guest OS and pauses execution so you can use a suitable (ARM) GDB etc (`target remote :1234`) to debug the running firmware. (use `[arm-gdb] [elf file]` to load the debug symbols.) If you have VS code with the "native debugging" extension, you can use this launch config with the Buddy firmware repository for debugging Mini firmware:
 ```
         {
             "type": "gdb",
             "request": "attach",
             "name": "Remote noboot QEMU",
-            "executable": "${workspaceRoot}/build/products/mini_debug_noboot",
+            "executable": "${workspaceRoot}/build-vscode/firmware",
             "target": ":1234",
             "remote": true,
             "cwd": "${workspaceRoot}", 
-            "gdbpath": "/usr/bin/gdb",
+            "gdbpath": "${workspaceRoot}/.dependencies/gcc-arm-none-eabi-7.3.1/bin/arm-none-eabi-gdb",
             "autorun": []
         },
 ```
