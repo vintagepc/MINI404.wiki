@@ -19,6 +19,6 @@ it just means you need to rerun the `configure` build tool with the `--enable-li
 
 QEMU has a `vvfat` driver which may make it possible to mount a directory of files to act as the contents of the USB stick. This is done wtih the following argument set:
 
-`-drive id=usbstick,file=fat:rw:some/directory` and `-device usb-storage,drive=usbstick`
+`-drive id=usbstick,file=fat:some/directory` and `-device usb-storage,drive=usbstick`
 
 Note this is read-only by default and care should be taken not to modify the directory on the host machine while the guest is running, as the changes will not get reflected in the guest. It appears to be an experimental feature, so mileage may vary. 
