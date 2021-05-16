@@ -13,5 +13,7 @@ Currently, the only supported arguments are:
 - `scripthelp` - Prints script syntax options to the terminal and quits. 
 - `script=[file]` - Executes `[file]` as a script in the scripting engine. 
 - `appendix` - sets a simulated appendix as present on the simulator (Only works if using bootloader/.bbf)
+- `gfx-lite` - Enable lite 3d visuals and status dashboard (requires CONFIG_OPENGL)
+- `gfx-full` - Enable full 3d visuals and status dashboard (requires CONFIG_OPENGL)
 
 Unrecognized options are ignored as opposed to generating an error. 
