@@ -21,7 +21,7 @@ Fan| Simulated fan component |:heavy_check_mark: Works - with tachometer feedbac
 Heater| Simulated heater cartridge | :heavy_check_mark: Works, feeds back temperature to thermistors.
 IRSensor| IR-based MKxS sensor | :heavy_check_mark: Works.
 MINDA| Z-endstop sensor |:warning: Not implemented - currently using Z min "stallguard" as MINDA input.
-Print Visualization |Viewing motion/print| :warning: Works in conjunction with MK404 IPCPrinter. Non-blocking so complex prints may not work well at this time. 
+Print[er] Visualization |Viewing motion/print| :heavy_check_mark: Works - see [Advanced Visuals](/vintagepc/MINI404/wiki/Advanced-Visuals)
 RotaryEncoder| Input knob | :heavy_check_mark: Works
 st25dv64k| I2C EEPROM chip | :heavy_check_mark: Works 
 st7789v | SPI Display driver | :heavy_check_mark: Works 
