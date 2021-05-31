@@ -13,9 +13,12 @@ Currently, the only supported arguments are:
 - `scripthelp` - Prints script syntax options to the terminal and quits. 
 - `script=[file]` - Executes `[file]` as a script in the scripting engine. 
 - `appendix` - sets a simulated appendix as present on the simulator (Only works if using bootloader/.bbf)
+
+Visualization options (see [Advanced Visuals](/vintagepc/MINI404/wiki/Advanced-Visuals) for details)
 - `gfx-2d` - Enable lite 2D status dashboard (requires CONFIG_OPENGL)
 - `gfx-lite` - Enable lite 3D visuals and status dashboard (requires CONFIG_OPENGL)
 - `gfx-full` - Enable full 3D visuals and status dashboard (requires CONFIG_OPENGL)
-
+- `colour-extrusion` - Colour simulated extrusions by line width.
+- `extrusion=[value]` - Specify rendering mode of simulated extrusions.
 
 Unrecognized options are ignored as opposed to generating an error. 
