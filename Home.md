@@ -2,6 +2,10 @@ Welcome to the MINI404 wiki! This is where I will try to keep documentation for 
 
 Be sure to check out [Getting Started](/vintagepc/MINI404/wiki/Getting-Started) if you are looking for info on how to compile or contribute. 
 
+## Known odd behaviour quirks:
+- Debug builds may trigger watchdog resets during fast filament loads. 
+- Hot-plugging USB causes a freeze-up 
+
 ## This is a list of features and functionality present in MINI404. 
 
 Note that "works" means the part is functional for the current needs of the simulation, not that it is fully implemented in all aspects or behaviours. 
