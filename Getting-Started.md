@@ -8,7 +8,7 @@ https://www.st.com/resource/en/reference_manual/dm00031020-stm32f405-415-stm32f4
 
 1. Clone the repository and install whatever your system needs to build QEMU. (If you build it but do not get a graphical window, ensure your system has the required GTK3/SDL2 development libraries installed, then re-run configure and rebuild)
 
-**Note:** QEMU's build system will take care of its own submodules (you won't need all of them but you can `init` and  `update` them all if you wish). However, the Prusa Mini subsection makes use of an additional repo that is not managed by meson/make. Ergo, it must be explicitly initialized before building. You'll know you missed this step if you get errors relating to `shmemq404`. In case you encounter problems, the module lives in `hw/arm/prusa/3rdParty/`. `git submodule update --init shmemq404` should do the trick.
+**Note:** QEMU's build system will take care of its own submodules (you won't need all of them but you can `init` and  `update` them all if you wish). However, in some older branches the Prusa Mini subsection makes use of an additional repo that is not managed by meson/make. Ergo, it must be explicitly initialized before building. You'll know you missed this step if you get errors relating to `shmemq404`. In case you encounter problems, the module lives in `hw/arm/prusa/3rdParty/`. `git submodule update --init shmemq404` should do the trick.
 
 then, 
 
