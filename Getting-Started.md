@@ -1,6 +1,6 @@
 ### Getting started:
 
-0. If you plan to develop, grab the reference documentation - it will be invaluable for debugging the simulated STM platform:
+- If you plan to develop, grab the reference documentation - it will be invaluable for debugging the simulated STM platform:
 Datasheet - with F407 specifics:
 [dm00037051.pdf](https://github.com/vintagepc/MINI404/files/5647292/dm00037051.pdf)
 General Reference manual for the Stm32Fxxx family describing the various registers and peripherals:
@@ -13,11 +13,12 @@ https://www.st.com/resource/en/reference_manual/dm00031020-stm32f405-415-stm32f4
 
 If using IPC mode and MK404, build the [pipe-frontend](https://github.com/vintagepc/MK404/tree/pipe-frontend) branch of MK404. Launch it with the `IPCPrinter` option. (`./MK404 IPCPrinter`)
 ~~It will create a `MK404.IPC` file in the same directory as the MK404 executable, and wait for QEMU to connect. 
-Symlink this IPC file to the same directory as the QEMU binary (`qemu-system-buddy`), e.g. `ln -s /path/to/MK404.IPC /path/to/qemu/binary/dir/`~~
+Symlink this IPC file to the same directory as the QEMU binary (`qemu-system-buddy`), e.g. `ln -s /path/to/MK404.IPC /path/to/qemu/binary/dir/`
 (Recent versions will use a shared memory queue instead of a named pipe, this symlink step is no longer required.)
 Then launch the Qemu binary. It will detect the IPC link and use MK404 for simulation display of indicators and motor positions.
+MK404 can continue running in the background across multiple quits and restarts of QEMU without issue, but if you close it or wish to stop using the IPC functionality, be sure to clean up the invalid symlink, as otherwise QEMU may hang during startup.~~
 
-MK404 can continue running in the background across multiple quits and restarts of QEMU without issue, but if you close it or wish to stop using the IPC functionality, be sure to clean up the invalid symlink, as otherwise QEMU may hang during startup. 
+Update: IPC has been deprecated in favour of integrating the additional GL windows directly. 
 
 ## Useful options: 
 `-d guest_errors` to print invalid accesses (e.g if you get "couldn't escalate to hard fault" errors)
