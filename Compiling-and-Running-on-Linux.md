@@ -13,4 +13,4 @@
 You can run a .bin file built without the bootloader (`mini_debug_noboot.bin`) or a `.bbf` file. If using the latter, then a copy of the buddy board bootloader must be placed in the same directory and named `bootloader.bin`.
 Attempting to run the raw ELF will not work as it is too large for the simulated memory. (I plan to fix this at some point so that debugging doesn't require you to keep track of pairs of ELF binaries and .bins)
 
-5. Launch with `./qemu-system-buddy -machine prusabuddy -kernel [filename.[bin|bbf]] [options...]` 
+5. Launch with `./qemu-system-buddy -machine prusa-mini -kernel [filename.[bin|bbf]] [options...]` 
