@@ -27,6 +27,8 @@ Preface: **Windows support is _beta_. This means it appears to be functional but
  - mingw64-x86_64-usbredir
  - python3-setuptools
 
+**Note:** This is with a fresh install of Cygwin and the same (minimal) set of packages used by the build runner. You may install more if you wish to use different or additional features, such as SDL. Note that gnutls may cause a "missing symbols" error relating to libidn2; if you encounter this you can disable it by providing the `--disable-gnutls` argument to the `configure` script.
+
 ## Compiling
 0. **Important:** set `core.autocrlf` to FALSE if using a Windows git client; otherwise the build scripts will be checked out with CRLF line endings, and bash will be unhappy.
 1. Check out a copy of the repository. 
