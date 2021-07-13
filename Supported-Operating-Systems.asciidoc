@@ -2,10 +2,18 @@
 
 ## Linux:
 
-Linux is the primary development environment, and should be fully supported and functional. At current we do not require any additional packages beyond what is expected by QEMU itself. 
+Linux is the primary development environment, and should be fully supported and functional. At current we do not require any additional packages beyond what is expected by QEMU itself. However, if you have installed GLEW, freeglut, and Mesa, you will be able to use the advanced 3d features and extrusion simulation.  
 
-## Windows/OSX support:
+- [More Info](https://github.com/vintagepc/MINI404/wiki/Compiling-and-Running-on-Linux)
 
-At this early stage of development neither Windows nor OSX is explicitly supported. It may be possible to compile QEMU for these platforms successfully, and if so please feel free to let me know what steps were necessary to get things working. In the future Windows builds may be included as part of the release. I have no plans to support OSX outside of community contributions/PRs. 
+## Windows
 
-For support on these platforms I refer you to the https://wiki.qemu.org/Hosts[QEMU build documentation]
+There is a 64-bit Windows package available as part of the tagged builds. You can also compile Mini404 yourself using Cygwin and MinGW. 
+
+- [More Info](https://github.com/vintagepc/MINI404/wiki/Compiling-and-Running-on-Windows)
+
+## OSX support
+
+I have no plans to support OSX outside of community contributions/PRs. I do not have the environment and do not have interest in acquiring it at this time.
+
+For support on this platform I refer you to the https://wiki.qemu.org/Hosts[QEMU build documentation]
