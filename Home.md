@@ -20,7 +20,7 @@ Ethernet | LAN connectivity | :heavy_check_mark: Appears to work, see [Ethernet]
 Fan| Simulated fan component |:heavy_check_mark: Works - with tachometer feedback
 Heater| Simulated heater cartridge | :heavy_check_mark: Works, feeds back temperature to thermistors.
 IRSensor| IR-based MKxS sensor | :heavy_check_mark: Works.
-MINDA| Z-endstop sensor |:warning: Not implemented - currently using Z min "stallguard" as MINDA input.
+MINDA| Z-endstop sensor |:warning: In progress. See #70
 Print[er] Visualization |Viewing motion/print| :heavy_check_mark: Works - see [Advanced Visuals](/vintagepc/MINI404/wiki/Advanced-Visuals)
 RotaryEncoder| Input knob | :heavy_check_mark: Works
 st25dv64k| I2C EEPROM chip | :heavy_check_mark: Works 
