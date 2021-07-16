@@ -20,6 +20,10 @@ MK404 can continue running in the background across multiple quits and restarts 
 
 Update: IPC has been deprecated in favour of integrating the additional GL windows directly. 
 
+## Command Line Configurator:
+
+ - I've created a [command line configuration tool](https://vintagepc.github.io/MINI404/Mini404Exec.html) to help you make sense of the quagmire of options. Just fill in what you want and it'll tell you what arguments you need (which you can then save to a batch file for future use!)
+
 ## Useful options: 
 `-d guest_errors` to print invalid accesses (e.g if you get "couldn't escalate to hard fault" errors)
 `-d unimp` to print "unimplemented" logging. Very spammy but might reveal why something doesn't work right if you capture it and narrow down to the part you are interested in.
