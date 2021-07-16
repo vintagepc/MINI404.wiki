@@ -37,6 +37,8 @@
 ### ir-sensor::
  - `Set(bool)                     ` - `Sets the IR sensor to the given value`
  - `Toggle()                      ` - `Toggles IR sensor state`
+### pinda::
+ - `SetMBL(int, int, bool)        ` - `Sets the given block of the 4x4 z-trigger grid to the specified value. (x,y,mm)`
 ### st7789v::
  - `Screenshot(string)            ` - `Takes a screenshot to the specified file.`
 ### thermistor::
