@@ -1,8 +1,12 @@
 Using a USB drive with Mini404 currently requires a raw image of the drive to be taken. You can use `dd` or any other tool as you wish, or create an empty FAT32 image with MK404 and copy files to it using `mcopy`. If cloning a drive to an image, be sure to image only the partition (e.g. `/dev/sdcX` and not the full drive `/dev/sdc`)
 
 To attach the drive to the system, pass the following command line arguments to `qemu-system-buddy`:
-- `-drive if=none,id=usbstick,format=raw,file=[filename.img]` to tell QEMU you wish to use a file as a virtual disk
+- `-drive id=usbstick,format=raw,file=[filename.img]` to tell QEMU you wish to use a file as a virtual disk
 - `-device usb-storage,drive=usbstick` to instruct it to attach the named drive (`usbstick`) as a USB Mass Storage Controller.
+
+Read-only images can be mounted by explicitly requesting `readonly=on` in the `-drive` option:
+
+- `-drive id=usbstick,format=raw,readonly=on,file=[filename.img]`
 
 :warning: QEMU does support passing through host USB devices, but this has NOT been tested/verfied with the Mini404 USB controller at this time - do not attempt it with a drive containing data you care about! :warning: 
 
@@ -17,8 +21,12 @@ it just means you need to rerun the `configure` build tool with the `--enable-li
 
 ## Alternative - Mounting a directory as a drive. 
 
-QEMU has a `vvfat` driver which may make it possible to mount a directory of files to act as the contents of the USB stick. This is done wtih the following argument set:
+QEMU has a `vvfat` driver which can mount a directory of files acting act as the contents of the USB stick. This is read-only by default and can be done with the following argument set:
 
-`-drive id=usbstick,file=fat:some/directory` and `-device usb-storage,drive=usbstick`
+`-drive id=usbstick,readonly=on,file=fat:some/directory`
 
-Note this is read-only by default and care should be taken not to modify the directory on the host machine while the guest is running, as the changes will not get reflected in the guest. It appears to be an experimental feature, so mileage may vary. 
+The `vvfat` device can optionally be made read-write with the following:
+
+`-drive id=usbstick,file=fat:rw:some/directory`
+
+Note that read-write support is experimental and care should be taken not to modify the directory on the host machine while the guest is running.
