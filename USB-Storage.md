@@ -30,3 +30,7 @@ The `vvfat` device can optionally be made read-write with the following:
 `-drive id=usbstick,file=fat:rw:some/directory`
 
 Note that read-write support is experimental and care should be taken not to modify the directory on the host machine while the guest is running.
+
+Do not forget after the drive definition to put there also
+
+- `-device usb-storage,drive=usbstick` to instruct it to attach the named drive (`usbstick`) as a USB Mass Storage Controller.
