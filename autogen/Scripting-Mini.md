@@ -1,6 +1,8 @@
 # Scripting options for the selected printer:
 ### E::
  - `GetPosFloat()                 ` - `Reports current position in mm.`
+### KeyCtl::
+ - `Key(string)                   ` - `Simulates a keypress`
 ### ScriptHost::
  - `Log(string)                   ` - `Print the std::string to stdout`
  - `SetQuitOnTimeout(bool)        ` - `If 1, quits when a timeout occurs. Exit code will be non-zero.`
@@ -71,20 +73,3 @@
  - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
  - `Set(float)                    ` - `Sets the temperature to a given value.`
  - `Short()                       ` - `Shorts the thermistor`
-Freeing E
-Freeing X
-Freeing Y
-Freeing Z
-Freeing encoder-input
-Freeing fan
-Freeing fan1
-Freeing heater
-Freeing heater1
-Freeing ir-sensor
-Freeing pinda
-Freeing st7789v
-Freeing thermistor
-Freeing thermistor1
-Freeing thermistor2
-Freeing thermistor3
-Freeing thermistor4
