@@ -3,3 +3,5 @@ Available Key Controls:
 - `S` - Takes a screenshot of the LCD with the current time as the filename. 
 - `s` - Twists encoder down 
 - `w` - Twists encoder up 
+../hw/arm/prusa/parts/thermistor.c WARNING: Unhandled thermistor table 0!
+../hw/arm/prusa/parts/thermistor.c WARNING: Unhandled thermistor table 0!

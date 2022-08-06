@@ -73,3 +73,5 @@
  - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
  - `Set(float)                    ` - `Sets the temperature to a given value.`
  - `Short()                       ` - `Shorts the thermistor`
+../hw/arm/prusa/parts/thermistor.c WARNING: Unhandled thermistor table 0!
+../hw/arm/prusa/parts/thermistor.c WARNING: Unhandled thermistor table 0!
