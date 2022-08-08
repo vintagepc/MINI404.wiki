@@ -2,8 +2,10 @@
 
 **NOTE**: You _must_ have a git checkout of the repository. Zip source downloads do not work as they are missing the submodule information and contents (and I'm not aware of a way to replace the standard github zip links on the repo main page)
 
-Compiling on Windows is done via Cygwin using the MinGW toolchain to produce a native Windows executable. (Cygwin environment is not required to run it)
-- In theory it is possible to compile using MSYS2 without Cygwin but in practice I did not have any luck and kept encountering errors relating to missing packages or bad development environment. 
+## ** NOTE: The following steps regarding Cygwin apply to `v0.9.4` and earlier only. Later commits require MSYS2 as Cygwin does not offer glib-2.56. Instructions for MSYS2 will be authored soon. **
+
+~Compiling on Windows is done via Cygwin using the MinGW toolchain to produce a native Windows executable. (Cygwin environment is not required to run it)~
+- ~In theory~ it is possible to compile using MSYS2 without Cygwin ~but in practice I did not have any luck and kept encountering errors relating to missing packages or bad development environment.~ 
 - I've also attempted to cross-compile from Ubuntu with MinGW (since the current build takes 30 minutes via Actions) with no success as Ubuntu's PPAs seem to be missing a number of required .dll packages.
 - Cross compiling can be done on OpenSuSE with MinGW but GitHub does not offer this as a build runner platform.
 
