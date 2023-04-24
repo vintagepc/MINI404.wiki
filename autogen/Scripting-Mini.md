@@ -26,6 +26,8 @@
  - `GetRPM()                      ` - `Reports the current RPM`
  - `Resume()                      ` - `Resumes a stalled fan.`
  - `Stall()                       ` - `Stalls the fan tachometer`
+### generic-spi-display::
+ - `Screenshot(string)            ` - `Takes a screenshot to the specified file.`
 ### heater::
  - `Open()                        ` - `Sets heater as open-circuit`
  - `Restore()                     ` - `Restores normal (non-open or runaway) state`
@@ -41,8 +43,6 @@
  - `Toggle()                      ` - `Toggles IR sensor state`
 ### pinda::
  - `SetMBL(int, int, bool)        ` - `Sets the given block of the 4x4 z-trigger grid to the specified value. (x,y,mm)`
-### st7789v::
- - `Screenshot(string)            ` - `Takes a screenshot to the specified file.`
 ### thermistor::
  - `Disconnect()                  ` - `Disconnects the thermistor`
  - `GetTemp()                     ` - `Prints the current temperature`
@@ -73,5 +73,4 @@
  - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
  - `Set(float)                    ` - `Sets the temperature to a given value.`
  - `Short()                       ` - `Shorts the thermistor`
-../hw/arm/prusa/parts/thermistor.c WARNING: Unhandled thermistor table 0!
-../hw/arm/prusa/parts/thermistor.c WARNING: Unhandled thermistor table 0!
+End Scripting options
