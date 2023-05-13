@@ -65,9 +65,6 @@
  - `SetTemp(float)                ` - `Sets the current temperature the heater uses to update the thermistor`
 ### hx717::
  - `Set(int)                      ` - `Sets the load cell output to the given value`
-### ir-sensor::
- - `Set(bool)                     ` - `Sets the IR sensor to the given value`
- - `Toggle()                      ` - `Toggles IR sensor state`
 ### loadcell::
 ### oc-latch::
  - `Set()                         ` - `Sets the overcurrent line to fault`

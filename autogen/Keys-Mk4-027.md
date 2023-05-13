@@ -1,7 +1,7 @@
 Available Key Controls:
 - `Enter` - Presses encoder button 
 - `S` - Takes a screenshot of the LCD with the current time as the filename. 
-- `f` - Toggles IR sensor state Toggles filament sensor state 
+- `f` - Toggles filament sensor state 
 - `p` - Trips power panic Trips power panic 
 - `s` - Twists encoder down 
 - `t` - Taps the loadcell 
