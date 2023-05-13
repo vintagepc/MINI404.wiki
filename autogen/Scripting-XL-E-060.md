@@ -15,6 +15,9 @@
  - `GetRPM()                      ` - `Reports the current RPM`
  - `Resume()                      ` - `Resumes a stalled fan.`
  - `Stall()                       ` - `Stalls the fan tachometer`
+### hall-sensor::
+ - `Set(int)                      ` - `Sets the hall sensor to the given value`
+ - `Toggle()                      ` - `Toggles hall filament sensor enum state`
 ### heater::
  - `Open()                        ` - `Sets heater as open-circuit`
  - `Restore()                     ` - `Restores normal (non-open or runaway) state`
