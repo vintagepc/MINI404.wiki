@@ -10,11 +10,12 @@ You will definitely want a copy of the STM32 reference manuals - they give decen
 
 QEMU uses a c-based object model which results in each "peripheral" being a mostly independent piece of code only tied together through common interface functions. The net result is they are mostly self contained, apart from e.g. the buses they use (SPI, I2C, etc). 
 
-The changes for STM32 support in Mini404 generally live in `hw/arm/prusa`, and are further subdivided by folders specific to each chip:
+The changes for STM32 support in Mini404 generally live in `hw/arm/prusa`, (rather than spreading them throughout the entire codebase and having to jump all over the file tree to find them) and are further subdivided by folders specific to each chip:
 
 - STM32_chips contains the header definitions that provide info specific to a chip or family of chips - the peripheral layout, memory settings, IRQ enumerations, etc. 
 - stm32_common contains code for peripherals that are common to multiple chips or families. If you look in these files you'll generally see multiple register definitions and instances for each supported item. It also contains some code to reduce boilerplate initialization of the different SoC families - usually it is enough to simply add a peripheral to the chip header and this template code will take care of it. However, in some cases manual wiring may be required, such as in the case of EXTI lines or some ADC linkages. 
 - stm32_[f030|f407|g070] contain things unique to those families as well as the generic SoC instance responsible for tying all the peripherals together. 
+- parts contains miscellaneous non STM32 related components that are required for sim functioning (such as stepper drivers, displays, etc). 
 
 ### General I/O
 
