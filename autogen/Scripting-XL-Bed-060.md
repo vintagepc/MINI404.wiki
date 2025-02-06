@@ -89,6 +89,9 @@
 ### powersource::
  - `SetPanic()                    ` - `Trips the Power Panic line`
  - `SetV(float)                   ` - `Sets the voltage readout to a given value.`
+### powersource1::
+ - `SetPanic()                    ` - `Trips the Power Panic line`
+ - `SetV(float)                   ` - `Sets the voltage readout to a given value.`
 ### thermistor::
  - `Disconnect()                  ` - `Disconnects the thermistor`
  - `GetTemp()                     ` - `Prints the current temperature`
@@ -132,6 +135,12 @@
  - `Set(float)                    ` - `Sets the temperature to a given value.`
  - `Short()                       ` - `Shorts the thermistor`
 ### thermistor15::
+ - `Disconnect()                  ` - `Disconnects the thermistor`
+ - `GetTemp()                     ` - `Prints the current temperature`
+ - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`
+ - `Set(float)                    ` - `Sets the temperature to a given value.`
+ - `Short()                       ` - `Shorts the thermistor`
+### thermistor16::
  - `Disconnect()                  ` - `Disconnects the thermistor`
  - `GetTemp()                     ` - `Prints the current temperature`
  - `Restore()                     ` - `Restores the thermistor to normal (unshorted, heater-operated) state`

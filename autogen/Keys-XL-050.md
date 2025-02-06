@@ -7,10 +7,15 @@ Available Key Controls:
 - `5` - Toggles filament sensor state 
 - `6` - Toggles filament sensor state 
 - `S` - Takes a screenshot of the LCD with the current time as the filename. 
+- `b` - Places head at dock 5 
+- `c` - Places head at dock 3 
 - `f` - Toggles IR sensor state 
 - `l` - Holds encoder for 2s 
+- `m` - Installs/removes the calibration pin 
 - `p` - Trips power panic Trips power panic 
 - `s` - Twists encoder down 
-- `t` - Taps the loadcell 
+- `v` - Places head at dock 4 
 - `w` - Twists encoder up 
+- `x` - Places head at dock 2 
+- `z` - Places head at dock 1 
 End Key Controls

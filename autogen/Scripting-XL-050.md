@@ -30,14 +30,6 @@
  - `Push()                        ` - `Presses the encoder`
  - `Reset()                       ` - `Resets the printer`
  - `Twist(int)                    ` - `Twists the encoder up(1)/down(-1)`
-### fan::
- - `GetRPM()                      ` - `Reports the current RPM`
- - `Resume()                      ` - `Resumes a stalled fan.`
- - `Stall()                       ` - `Stalls the fan tachometer`
-### fan1::
- - `GetRPM()                      ` - `Reports the current RPM`
- - `Resume()                      ` - `Resumes a stalled fan.`
- - `Stall()                       ` - `Stalls the fan tachometer`
 ### generic-spi-display::
  - `Screenshot(string)            ` - `Takes a screenshot to the specified file.`
 ### hall-sensor::
@@ -58,12 +50,9 @@
 ### hall-sensor5::
  - `Set(int)                      ` - `Sets the hall sensor to the given value`
  - `Toggle()                      ` - `Toggles hall filament sensor enum state`
-### hx717::
- - `Set(int)                      ` - `Sets the load cell output to the given value`
 ### ir-sensor::
  - `Set(bool)                     ` - `Sets the IR sensor to the given value`
  - `Toggle()                      ` - `Toggles IR sensor state`
-### loadcell::
 ### oc-latch::
  - `Set()                         ` - `Sets the overcurrent line to fault`
  - `Toggle()                      ` - `Clears the overcurrent fault line`
